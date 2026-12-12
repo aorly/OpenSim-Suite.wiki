@@ -2,7 +2,7 @@ Administrator-managed gates, paired stand requests, release and expiry against s
 
 [All modules](https://github.com/aorly/OpenSim-Suite/wiki/Blade)
 
-View namespace **opensimstandplan** · [Module source](https://github.com/aorly/OpenSim-Suite/tree/65645fad82c8c239de55ad8b8848fc58c5cd5828/modules/OpenSimStandplan)
+View namespace **opensimstandplan** · [Module source](https://github.com/aorly/OpenSim-Suite/tree/adf2bdf2441234130a3ed4df6be7a776821e9c10/modules/OpenSimStandplan)
 
 - [opensimstandplan::index](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimStandplan-index)
 - [opensimstandplan::manage](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimStandplan-manage)

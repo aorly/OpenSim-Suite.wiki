@@ -1,4 +1,4 @@
-[OpenSimThemes](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimThemes) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/65645fad82c8c239de55ad8b8848fc58c5cd5828/modules/OpenSimThemes/Resources/themes/horizon/app.blade.php)
+[OpenSimThemes](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimThemes) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/adf2bdf2441234130a3ed4df6be7a776821e9c10/modules/OpenSimThemes/Resources/themes/horizon/app.blade.php)
 
 `modules/OpenSimThemes/Resources/themes/horizon/app.blade.php`
 
@@ -61,21 +61,11 @@ View reference `Horizon / app`
                 <a class="btn btn-primary" href="{{ url('/login') }}">@lang('common.login')</a>
             @endauth
         </header>
-        <main class="hz-main" id="hz-main">
+        <main class="hz-main" id="hz-main" data-hz-page="{{ request()->route()?->getName() }}">
             @include('flash.message')
             @auth
-                @if(app()->bound('horizon.desk'))
-                    @foreach(app('horizon.desk')->groups() as $heading=>$links)
-                        @if(count($links)>1 && isset($links[request()->route()?->getName()]))
-                            <nav class="hz-context" aria-label="{{ $heading }}">
-                                @foreach($links as $name=>[$title,$icon])
-                                    @unless(request()->routeIs($name))
-                                        <a href="{{ route($name) }}"><i class="bi bi-{{ $icon }}"></i> {{ $title }}</a>
-                                    @endunless
-                                @endforeach
-                            </nav>
-                        @endif
-                    @endforeach
+                @if(app()->bound('horizon.desk') && class_exists(\Modules\OpenSimThemes\Services\PilotContext::class))
+                    @include('horizon-context')
                 @endif
             @endauth
             @yield('content')
