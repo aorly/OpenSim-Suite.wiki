@@ -1,4 +1,4 @@
-[OpenSimCharter](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimCharter) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/b382347f2c3e76e86303c3c7bbe8a3c7bdf8f788/modules/OpenSimCharter/Resources/views/admin/settings.blade.php)
+[OpenSimCharter](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimCharter) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/725fc1ee15fc9396c6cbfc43a82020ca07e36290/modules/OpenSimCharter/Resources/views/admin/settings.blade.php)
 
 `modules/OpenSimCharter/Resources/views/admin/settings.blade.php`
 

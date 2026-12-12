@@ -24,4 +24,4 @@ The table describes source ports. A successful fresh installation does not estab
 | `JetsGoAcars` | [OpenSimAcars](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimAcars) | Preserves desktop API paths and tables. Excludes the standalone updater and hosted navigation integration. Test desktop tracking before rollout. |
 | `New` | [OpenSimThemes](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimThemes) | Optional pilot website theme library. Horizon installs separately. |
 
-[Pending checks by module](https://github.com/aorly/OpenSim-Suite/blob/b382347f2c3e76e86303c3c7bbe8a3c7bdf8f788/suite.json)
+[Pending checks by module](https://github.com/aorly/OpenSim-Suite/blob/725fc1ee15fc9396c6cbfc43a82020ca07e36290/suite.json)
