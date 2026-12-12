@@ -1,13 +1,15 @@
-[OpenSimDispatch](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimDispatch) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/74a81d80eaa2e1d7a9200825c7d9ac740beea20b/modules/OpenSimDispatch/Resources/views/admin.blade.php)
+[OpenSimDispatch](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimDispatch) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/2d49d896912739865e77134cc647060087a993ed/modules/OpenSimDispatch/Resources/views/admin.blade.php)
 
 `modules/OpenSimDispatch/Resources/views/admin.blade.php`
 
 View reference `opensimdispatch::admin`
 
 ```blade
-@extends('admin.app')
-@section('title','Free Route Dispatch')
-@section('content')<div class="container-fluid"><h1>Free Route Dispatch</h1><p>Independent private flights, aircraft reservations and SimBrief handoff.</p>
+@extends('opensimcore::admin-layout')
+@section('title', 'Free route dispatch')
+@section('os_intro')Manage private flights, reservations and the SimBrief handoff.@endsection
+@section('os_body')
+<div class="container-fluid">
 @if(session('dispatch_status'))<div class="alert alert-success">{{ session('dispatch_status') }}</div>@endif
 @if($errors->any())<div class="alert alert-danger">{{ $errors->first() }}</div>@endif
 @if(!$ready)<form method="post" action="{{ route('opensimdispatch.admin.install') }}">@csrf<p>Create the module settings and dispatch ledger. Existing flights and history are preserved.</p><button class="btn btn-primary">Install dispatch database</button></form>@else

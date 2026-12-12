@@ -1,25 +1,15 @@
-[OpenSimAcars](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimAcars) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/74a81d80eaa2e1d7a9200825c7d9ac740beea20b/modules/OpenSimAcars/Resources/views/admin/index.blade.php)
+[OpenSimAcars](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimAcars) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/2d49d896912739865e77134cc647060087a993ed/modules/OpenSimAcars/Resources/views/admin/index.blade.php)
 
 `modules/OpenSimAcars/Resources/views/admin/index.blade.php`
 
 View reference `opensimacars::admin.index`
 
 ```blade
-@extends('admin.app')
-
-@section('title', 'OpenSim ACARS')
-
-@section('content')
-<div class="card border-blue-bottom">
-    <div class="content">
-        <div class="header">
-            <h4 class="title">ACARS management</h4>
-            <p class="category">
-                Manage the desktop app, flight policy and airline integrations.
-            </p>
-        </div>
-
-        @if(session('status'))
+@extends('opensimcore::admin-layout')
+@section('title', 'ACARS management')
+@section('os_intro')Configure the desktop app, flight rules and airline integrations.@endsection
+@section('os_body')
+@if(session('status'))
             <div class="alert alert-success">{{ session('status') }}</div>
         @endif
         @if($errors->any())
@@ -34,9 +24,6 @@ View reference `opensimacars::admin.index`
                 </form>
             </div>
         @endif
-    </div>
-</div>
-
 <div id="acars-management">
     <nav class="acars-section-nav" aria-label="ACARS settings">
         <a href="#overview" data-acars-section="overview">Overview</a>

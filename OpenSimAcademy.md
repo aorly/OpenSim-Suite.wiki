@@ -2,7 +2,7 @@ Administrator-configured exams, certificates and transactional linked-qualificat
 
 [All modules](https://github.com/aorly/OpenSim-Suite/wiki/Blade)
 
-View namespace **TypeRatingExams** · [Module source](https://github.com/aorly/OpenSim-Suite/tree/74a81d80eaa2e1d7a9200825c7d9ac740beea20b/modules/OpenSimAcademy)
+View namespace **TypeRatingExams** · [Module source](https://github.com/aorly/OpenSim-Suite/tree/2d49d896912739865e77134cc647060087a993ed/modules/OpenSimAcademy)
 
 - [TypeRatingExams::admin.index](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimAcademy-admin-index)
 - [TypeRatingExams::admin.questions](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimAcademy-admin-questions)

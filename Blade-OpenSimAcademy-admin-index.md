@@ -1,46 +1,27 @@
-[OpenSimAcademy](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimAcademy) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/74a81d80eaa2e1d7a9200825c7d9ac740beea20b/modules/OpenSimAcademy/Resources/views/admin/index.blade.php)
+[OpenSimAcademy](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimAcademy) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/2d49d896912739865e77134cc647060087a993ed/modules/OpenSimAcademy/Resources/views/admin/index.blade.php)
 
 `modules/OpenSimAcademy/Resources/views/admin/index.blade.php`
 
 View reference `TypeRatingExams::admin.index`
 
 ```blade
-@extends('admin.app')
-@section('title', 'Type Rating Exams Manager')
-
-@section('content')
-<div class="content" style="padding-top: 15px;">
-
-  {{-- Studio Header --}}
-  <div class="card border-0" style="border-radius: 16px; margin-bottom: 25px; box-shadow: 0 4px 20px rgba(0,0,0,0.06); background: #ffffff; border-left: 5px solid #0071e3 !important;">
-    <div class="content" style="padding: 24px 28px;">
-      <div class="row align-items-center">
-        <div class="col-md-9">
-          <h3 style="margin: 0 0 6px 0; font-weight: 700; color: #1d1d1f;">
-            <i class="pe-7s-medal text-primary" style="font-size: 26px;"></i> Type Rating Exams &amp; Fleet Qualification Studio
-          </h3>
-          <p class="text-muted" style="margin-bottom: 0; font-size: 13.5px;">
-            Create aircraft technical quizzes, manage pass thresholds, and automatically unlock subfleets for pilots when they demonstrate aircraft system proficiency.
-          </p>
-        </div>
-        <div class="col-md-3 text-right">
-          <span class="badge" style="background-color: #34c759; padding: 6px 14px; font-size: 12px; border-radius: 999px;">
-            {{ $exams->count() }} Active Exams
-          </span>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div class="row">
+@extends('opensimcore::admin-layout')
+@section('title', 'Type rating exams')
+@section('os_intro')Manage exams, pass marks and linked aircraft qualifications.@endsection
+@section('os_actions')
+<span class="os-tag">{{ $exams->count() }} exams</span>
+@endsection
+@section('os_body')
+<div>
+<div class="row">
 
     {{-- Left Column: Exams Table --}}
     <div class="col-md-8">
-      <div class="card" style="border-radius: 16px; box-shadow: 0 4px 16px rgba(0,0,0,0.04); border: 1px solid rgba(0,0,0,0.06); margin-bottom: 25px;">
-        <div class="header" style="padding: 20px 24px; border-bottom: 1px solid rgba(0,0,0,0.06);">
-          <h4 class="title" style="font-weight: 600; color: #1d1d1f;">Configured Aircraft Exams</h4>
+      <div class="card">
+        <div class="header">
+          <h4 class="title">Configured Aircraft Exams</h4>
         </div>
-        <div class="content table-responsive table-full-width" style="padding: 10px 24px 20px 24px;">
+        <div class="content table-responsive table-full-width">
           <table class="table table-hover table-striped">
             <thead>
               <tr>
@@ -56,7 +37,7 @@ View reference `TypeRatingExams::admin.index`
               @forelse($exams as $exam)
                 <tr>
                   <td>
-                    <span class="badge" style="background: #1d1d1f; color: #fff; padding: 4px 8px; border-radius: 6px; font-family: monospace;">
+                    <span class="badge" style="background: var(--ink); color: #fff; padding: 4px 8px; border-radius: 6px; font-family: monospace;">
                       {{ $exam->aircraft_icao }}
                     </span>
                   </td>
@@ -99,11 +80,11 @@ View reference `TypeRatingExams::admin.index`
 
       {{-- Recent Attempts Table --}}
       @if($recentAttempts->isNotEmpty())
-        <div class="card" style="border-radius: 16px; box-shadow: 0 4px 16px rgba(0,0,0,0.04); border: 1px solid rgba(0,0,0,0.06); margin-bottom: 25px;">
-          <div class="header" style="padding: 20px 24px; border-bottom: 1px solid rgba(0,0,0,0.06);">
-            <h4 class="title" style="font-weight: 600; color: #1d1d1f;">Recent Pilot Exam Attempts</h4>
+        <div class="card">
+          <div class="header">
+            <h4 class="title">Recent Pilot Exam Attempts</h4>
           </div>
-          <div class="content table-responsive table-full-width" style="padding: 10px 24px 20px 24px;">
+          <div class="content table-responsive table-full-width">
             <table class="table table-hover">
               <thead>
                 <tr>
@@ -139,11 +120,11 @@ View reference `TypeRatingExams::admin.index`
 
     {{-- Right Column: Create New Exam --}}
     <div class="col-md-4">
-      <div class="card" style="border-radius: 16px; box-shadow: 0 4px 16px rgba(0,0,0,0.04); border: 1px solid rgba(0,0,0,0.06); margin-bottom: 25px;">
-        <div class="header" style="padding: 20px 24px; border-bottom: 1px solid rgba(0,0,0,0.06);">
-          <h4 class="title" style="font-weight: 600; color: #1d1d1f;">Create New Type Rating Exam</h4>
+      <div class="card">
+        <div class="header">
+          <h4 class="title">Create New Type Rating Exam</h4>
         </div>
-        <div class="content" style="padding: 20px 24px;">
+        <div class="content">
           <form action="{{ route('typerating-exams.admin.store_exam') }}" method="POST">
             @csrf
 

@@ -1,4 +1,4 @@
-[OpenSimAcars](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimAcars) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/74a81d80eaa2e1d7a9200825c7d9ac740beea20b/modules/OpenSimAcars/Resources/views/admin/rules.blade.php)
+[OpenSimAcars](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimAcars) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/2d49d896912739865e77134cc647060087a993ed/modules/OpenSimAcars/Resources/views/admin/rules.blade.php)
 
 `modules/OpenSimAcars/Resources/views/admin/rules.blade.php`
 
@@ -40,7 +40,7 @@ View reference `opensimacars::admin.rules`
             <div class="acars-toolbar acars-actions">
                 <button type="button" class="btn btn-default" data-edit-rule="{{ $rule->id }}" aria-label="Edit {{ $rule->name }}">Edit</button>
                 <form method="POST" action="{{ route('opensimacars.admin.rules.toggle',$rule) }}">@csrf<input type="hidden" name="revision" value="{{ $ruleService->revision($rule) }}"><button class="btn btn-default" type="submit">{{ $rule->enabled?'Disable':'Enable' }}</button></form>
-                <form method="POST" action="{{ route('opensimacars.admin.rules.delete',$rule) }}" data-confirm="Delete this rule permanently? Export a backup first.">@csrf @method('DELETE')<input type="hidden" name="revision" value="{{ $ruleService->revision($rule) }}"><button class="btn btn-default" type="submit">Delete</button></form>
+                <form method="POST" action="{{ route('opensimacars.admin.rules.delete',$rule) }}" data-confirm="Delete this rule permanently? Export a backup first.">@csrf @method('DELETE')<input type="hidden" name="revision" value="{{ $ruleService->revision($rule) }}"><button class="btn os-remove" type="submit">Delete</button></form>
             </div>
         </article>
     @empty

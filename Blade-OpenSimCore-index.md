@@ -1,18 +1,19 @@
-[OpenSimCore](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimCore) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/74a81d80eaa2e1d7a9200825c7d9ac740beea20b/modules/OpenSimCore/Resources/views/index.blade.php)
+[OpenSimCore](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimCore) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/2d49d896912739865e77134cc647060087a993ed/modules/OpenSimCore/Resources/views/index.blade.php)
 
 `modules/OpenSimCore/Resources/views/index.blade.php`
 
 View reference `opensimcore::index`
 
 ```blade
-@extends('admin.app')
-@section('title', 'OpenSim Suite')
-@section('content')
-<section class="card"><div class="card-body">
-    <h1>OpenSim Suite</h1>
+@extends('opensimcore::admin-layout')
+@section('title', 'Suite overview')
+@section('os_intro')Check module availability, shared services and optional connections.@endsection
+@section('os_body')
+<section class="os-panel">
+
     <h2>Optional integrations</h2>
-    <p>Connections activate when both modules register their services. Each feature can run with Core alone.</p>
-    <div class="table-responsive">
+    <p>{{ count(array_filter($integrations, fn($item) => !$item['missing'])) }} of {{ count($integrations) }} connections active. Each feature can run with Core alone.</p>
+    <div class="table-responsive os-integrations">
         <table class="table align-middle">
             <thead><tr><th>Feature</th><th>Partner</th><th>Benefit</th><th>Connection</th></tr></thead>
             <tbody>
@@ -33,16 +34,16 @@ View reference `opensimcore::index`
             </tbody>
         </table>
     </div>
-    <h2>Capabilities registered with the suite</h2>
+    </section><div class="os-grid"><details class="os-panel"><summary>Registered services ({{ count($capabilities) }})</summary>
     <ul>@forelse($capabilities as $capability => $module)<li>{{ $capability }} · {{ $module }}</li>@empty<li>No migrated feature providers registered yet.</li>@endforelse</ul>
-    <h2>Airport reference</h2>
+    </details><details class="os-panel"><summary>Airport reference</summary>
     <p>Uses your phpVMS airport catalogue. No AIRAC module or navigation database is included.</p>
     <ul>@foreach($airportCapabilities as $capability => $available)<li>{{ str_replace('_', ' ', $capability) }}: {{ $available ? 'Available' : 'Not supplied' }}</li>@endforeach</ul>
-    <h2>Migration catalogue</h2>
-    <p>Installation does not prove stock compatibility. Ported modules show suite dependencies; remaining entries show legacy dependencies that still need extraction.</p>
+    </details></div><section class="os-panel"><h2>Module catalogue</h2>
+
     <div class="table-responsive"><table class="table"><thead><tr><th>Feature</th><th>Module ID</th><th>Installed state</th><th>Missing dependencies</th><th>Migration status</th></tr></thead><tbody>
     @foreach($modules as $module)<tr><td>{{ $module['name'] }}</td><td>{{ $module['module'] ?? $module['legacy_id'] }}</td><td>{{ !$module['installed'] ? 'Not installed' : ($module['enabled'] ? 'Enabled' : 'Disabled') }}</td><td>{{ implode(', ', $module['missing_dependencies']) ?: 'None declared missing' }}</td><td>{{ $module['stage'] }}</td></tr>@endforeach
     </tbody></table></div>
-</div></section>
+</section>
 @endsection
 ```

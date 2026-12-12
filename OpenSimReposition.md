@@ -2,7 +2,7 @@ Aircraft positioning to the pilot’s station, with eligibility checks and confi
 
 [All modules](https://github.com/aorly/OpenSim-Suite/wiki/Blade)
 
-View namespace **opensimreposition** · [Module source](https://github.com/aorly/OpenSim-Suite/tree/74a81d80eaa2e1d7a9200825c7d9ac740beea20b/modules/OpenSimReposition)
+View namespace **opensimreposition** · [Module source](https://github.com/aorly/OpenSim-Suite/tree/2d49d896912739865e77134cc647060087a993ed/modules/OpenSimReposition)
 
 - [opensimreposition::admin](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimReposition-admin)
 - [opensimreposition::errors](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimReposition-errors)

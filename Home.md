@@ -17,7 +17,7 @@ OpenSimCore and all 16 feature ports are available for development testing on ph
 
 | Module | Views | Purpose |
 |---|---:|---|
-| [OpenSimCore](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimCore) | 2 | Shared services, capability registration and dependency diagnostics |
+| [OpenSimCore](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimCore) | 4 | Shared services, capability registration and dependency diagnostics |
 | [OpenSimCrewlink](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimCrewlink) | 3 | Shared cockpit pairing, stock Blade pages, migrations and ownership checks |
 | [OpenSimAcademy](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimAcademy) | 6 | Administrator-configured exams, certificates and transactional linked-qualification awards |
 | [OpenSimCabin](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimCabin) | 3 | Estimated cabin feedback, stock Blade pages, private report access and repeatable generation |
