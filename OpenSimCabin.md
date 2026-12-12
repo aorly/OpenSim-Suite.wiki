@@ -2,7 +2,7 @@ Estimated cabin feedback, stock Blade pages, private report access and repeatabl
 
 [All modules](https://github.com/aorly/OpenSim-Suite/wiki/Blade)
 
-View namespace **paxexperience** · [Module source](https://github.com/aorly/OpenSim-Suite/tree/738176b928326bf9d30ce29eb96330e75ddf9e2b/modules/OpenSimCabin)
+View namespace **paxexperience** · [Module source](https://github.com/aorly/OpenSim-Suite/tree/b382347f2c3e76e86303c3c7bbe8a3c7bdf8f788/modules/OpenSimCabin)
 
 - [paxexperience::index](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimCabin-index)
 - [paxexperience::pilot_report](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimCabin-pilot_report)

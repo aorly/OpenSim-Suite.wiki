@@ -2,7 +2,7 @@
 
 Standard phpVMS first. React optional. No AIRAC module or navigation dataset bundled.
 
-OpenSimCore and all 16 feature ports are available for development testing on phpVMS 7.0.13. The combined package passed a clean MySQL installation and default-theme browser checks. Production upgrades remain unverified.
+OpenSimCore and 17 features are available for development testing on phpVMS 7.0.13. The combined package passed a clean MySQL installation and default-theme browser checks. Production upgrades remain unverified.
 
 
 - [Installation and configuration](https://github.com/aorly/OpenSim-Suite/wiki/Installation)
@@ -33,6 +33,7 @@ OpenSimCore and all 16 feature ports are available for development testing on ph
 | [OpenSimCharter](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimCharter) | 12 | Pilot mission board, private bookings, operator-entered runway screening, generation and administration |
 | [OpenSimOperations](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimOperations) | 2 | Points, retry queue, pilot defects, maintenance work orders and funded automation |
 | [OpenSimChallenges](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimChallenges) | 2 | Tours, group flights, hour and flight targets, awards and progress |
+| [OpenSimThemes](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimThemes) | 10 | Pilot theme installation, layout selection and Horizon styles |
 | [OpenSimAcars](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimAcars) | 13 | Desktop API, dispatch, telemetry, debrief, pilot scenery inventory, rules and branding |
 
 [Source repository](https://github.com/aorly/OpenSim-Suite)

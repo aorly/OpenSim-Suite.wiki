@@ -25,6 +25,19 @@ Update OpenSimCore first. Every suite administration page extends `opensimcore::
 
 When adding an admin screen, define `title`, `os_intro` and `os_body` sections. Use `os_actions` for header links or buttons. Wrap wide tables in `.os-scroll` and use `.os-panel` for related controls.
 
+### Pilot themes
+
+**Horizon** is a separate pilot layout for stock phpVMS 7.0.13. It provides its own navigation, dashboard, flight finder, bids, homepage and sign-in. Keep Seven installed for inherited forms and widgets. Neither Seven nor Beta is modified.
+
+1. Install and enable OpenSimCore and OpenSimThemes. Run `php artisan cache:clear` if phpVMS has cached its module inventory. No new database tables are needed.
+2. Open **OpenSim Suite → Pilot themes** at `/admin/opensim/themes`. Choose **Install Horizon**, then **Activate Horizon**. Installation requires write access to `resources/views/layouts` and the theme cache. To switch back, activate the previous layout here or in the standard phpVMS settings.
+3. Choose a preset or edit the navigation, button and highlight colours, spacing and corner radius. Save a uniquely named copy, then apply it. The example uses sample data. The selection applies to all Horizon pilots. Each browser remembers its own light or dark preference.
+4. Export the selected style as JSON. Import a style up to 8 KB with a unique name. No code, CSS or templates are accepted in style uploads. Keep `storage/app/opensim/themes` writable and backed up.
+
+**Manual install**. Copy `modules/OpenSimThemes/Resources/themes/horizon` into `resources/views/layouts/horizon` or extract the Horizon ZIP into the phpVMS root. Open phpVMS settings to refresh the theme list. The standalone layout uses the default palette when the manager is disabled. Layout files are independent copies. Back them up and update them separately when upgrading the suite.
+
+**Other layouts**. Stage only trusted, reviewed Blade templates in `storage/app/opensim/theme-packages/<name>/`. Use a matching lowercase theme name in `theme.json`, with `app.blade.php` beside it. Include only Blade files and theme.json. Install required assets separately. Refresh the manager, install and activate. Existing folders are protected against replacement. Third-party layouts retain their own styling.
+
 ### Cron health
 
 Open **OpenSim Suite → Cron health** at `/admin/opensim/crons`. Configure one hosting job to run `php artisan schedule:run` every minute in the phpVMS root. Use a PHP CLI with the same extensions as the website, including for spawned commands. Use `php artisan schedule:list` to check registration.

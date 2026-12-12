@@ -2,7 +2,7 @@ Connected monthly assignments with eligibility checks and accepted-report reconc
 
 [All modules](https://github.com/aorly/OpenSim-Suite/wiki/Blade)
 
-View namespace **opensimroster** · [Module source](https://github.com/aorly/OpenSim-Suite/tree/738176b928326bf9d30ce29eb96330e75ddf9e2b/modules/OpenSimRoster)
+View namespace **opensimroster** · [Module source](https://github.com/aorly/OpenSim-Suite/tree/b382347f2c3e76e86303c3c7bbe8a3c7bdf8f788/modules/OpenSimRoster)
 
 - [opensimroster::admin](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimRoster-admin)
 - [opensimroster::index](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimRoster-index)

@@ -22,5 +22,6 @@ The table describes source ports. A successful fresh installation does not estab
 | `PilotPassport` | [OpenSimAtlas](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimAtlas) | Passport stamps from accepted reports and suggestions from today’s operating calendar |
 | `TypeRatingExams` | [OpenSimAcademy](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimAcademy) | Administrator-configured exams, certificates and transactional linked-qualification awards |
 | `JetsGoAcars` | [OpenSimAcars](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimAcars) | Preserves desktop API paths and tables. Excludes the standalone updater and hosted navigation integration. Test desktop tracking before rollout. |
+| `New` | [OpenSimThemes](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimThemes) | Optional pilot website theme library. Horizon installs separately. |
 
-[Pending checks by module](https://github.com/aorly/OpenSim-Suite/blob/738176b928326bf9d30ce29eb96330e75ddf9e2b/suite.json)
+[Pending checks by module](https://github.com/aorly/OpenSim-Suite/blob/b382347f2c3e76e86303c3c7bbe8a3c7bdf8f788/suite.json)

@@ -2,7 +2,7 @@ Pilot jumpseat quotes, passenger movement and receipts
 
 [All modules](https://github.com/aorly/OpenSim-Suite/wiki/Blade)
 
-View namespace **opensimdeadhead** · [Module source](https://github.com/aorly/OpenSim-Suite/tree/738176b928326bf9d30ce29eb96330e75ddf9e2b/modules/OpenSimDeadhead)
+View namespace **opensimdeadhead** · [Module source](https://github.com/aorly/OpenSim-Suite/tree/b382347f2c3e76e86303c3c7bbe8a3c7bdf8f788/modules/OpenSimDeadhead)
 
 - [opensimdeadhead::admin](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimDeadhead-admin)
 - [opensimdeadhead::errors](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimDeadhead-errors)
