@@ -1,4 +1,4 @@
-[OpenSimThemes](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimThemes) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/de1d9725b9b53b9f276ca0e2cc85ee66ff556c63/modules/OpenSimThemes/Resources/themes/horizon/horizon-plan.blade.php)
+[OpenSimThemes](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimThemes) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/09ed68c388e6c82c3c3037f6a655763135a50b40/modules/OpenSimThemes/Resources/themes/horizon/horizon-plan.blade.php)
 
 `modules/OpenSimThemes/Resources/themes/horizon/horizon-plan.blade.php`
 
@@ -6,6 +6,22 @@ View reference `Horizon / horizon-plan`
 
 ```blade
 @if(request()->routeIs('frontend.simbrief.briefing') && isset($simbrief->xml))
+    @php($xml=$simbrief->xml)
+    <dl class="hz-planning">
+        @foreach(['Block fuel'=>$xml->fuel->plan_ramp??null,'Trip fuel'=>$xml->fuel->enroute_burn??null,'Reserve'=>$xml->fuel->reserve??null,'Payload'=>$xml->weights->payload??null] as $caption=>$weight)
+            @if(is_numeric((string)$weight))
+                <div><dt>{{ $caption }}</dt><dd>{{ number_format((float)(string)$weight) }} {{ $xml->params->units??'' }}</dd></div>
+            @endif
+        @endforeach
+    </dl>
+    @if(!empty($xml->weather->orig_metar) || !empty($xml->weather->dest_metar))
+        <details class="hz-panel mb-3">
+            <summary>Departure and arrival METAR · saved briefing</summary>
+            @foreach([$xml->weather->orig_metar??null,$xml->weather->dest_metar??null] as $metar)
+                @if((string)$metar!=='')<p class="font-monospace mt-2 text-break">{{ (string)$metar }}</p>@endif
+            @endforeach
+        </details>
+    @endif
     @php($planRoute=trim((string)($simbrief->xml->general->route??'')))
     @if($planRoute!=='')
         <section class="hz-panel mb-3">
@@ -38,6 +54,7 @@ View reference `Horizon / horizon-plan`
             <strong>{{ $aircraft->registration }} · {{ $aircraft->icao }}</strong>
         </div>
         <p class="hz-sub">{{ $flight->ident }} · Scheduled block time @minutestotime($flight->flight_time)</p>
+        <dl class="hz-planning" id="hz-load-summary"></dl>
         <output class="font-monospace text-break" id="hz-route-preview"></output>
     </section>
     <script>
@@ -45,7 +62,23 @@ View reference `Horizon / horizon-plan`
         const field=document.querySelector('#sbapiform [name="route"]');
         if(!field)return;
         field.setAttribute('aria-label','Planned ATC route');
-        const refresh=()=>document.getElementById('hz-route-preview').textContent=field.value.trim()||'No route entered';
+        const summary=document.getElementById('hz-load-summary');
+        const refresh=()=>{
+            document.getElementById('hz-route-preview').textContent=field.value.trim()||'No route entered';
+            summary.replaceChildren();
+            for(const [label,selector] of [
+                ['Passengers','[name=pax]'],['Payload','#tPayload'],['Cargo','#tCargoload'],
+                ['Alternate','[name=altn]'],['Contingency','[name=contpct]'],['Reserve','[name=resvrule]'],['Units','#kgslbs']
+            ]){
+                const control=field.form.querySelector(selector);
+                const value=control?.selectedOptions?.[0]?.textContent||control?.value;
+                if(!value)continue;
+                const cell=document.createElement('div'), title=document.createElement('dt'), data=document.createElement('dd');
+                title.textContent=label;data.textContent=value;
+                cell.append(title,data);summary.append(cell);
+            }
+        };
+        field.form.addEventListener('change',refresh);
         field.addEventListener('input',refresh);
         refresh();
     });

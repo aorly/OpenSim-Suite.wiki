@@ -2,7 +2,7 @@ Pilot theme installation, layout selection and Horizon styles
 
 [All modules](https://github.com/aorly/OpenSim-Suite/wiki/Blade)
 
-View namespace **opensimthemes** · [Module source](https://github.com/aorly/OpenSim-Suite/tree/de1d9725b9b53b9f276ca0e2cc85ee66ff556c63/modules/OpenSimThemes)
+View namespace **opensimthemes** · [Module source](https://github.com/aorly/OpenSim-Suite/tree/09ed68c388e6c82c3c3037f6a655763135a50b40/modules/OpenSimThemes)
 
 - [Horizon / airports.show](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimThemes-horizon-airports-show)
 - [Horizon / app](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimThemes-horizon-app)
@@ -14,11 +14,13 @@ View namespace **opensimthemes** · [Module source](https://github.com/aorly/Ope
 - [Horizon / flights.bids](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimThemes-horizon-flights-bids)
 - [Horizon / flights.index](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimThemes-horizon-flights-index)
 - [Horizon / flights.map](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimThemes-horizon-flights-map)
+- [Horizon / flights.route-map](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimThemes-horizon-flights-route-map)
 - [Horizon / flights.simbrief_aircraft](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimThemes-horizon-flights-simbrief_aircraft)
 - [Horizon / home](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimThemes-horizon-home)
 - [Horizon / horizon-context](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimThemes-horizon-horizon-context)
 - [Horizon / horizon-debrief](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimThemes-horizon-horizon-debrief)
 - [Horizon / horizon-filter](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimThemes-horizon-horizon-filter)
+- [Horizon / horizon-journey](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimThemes-horizon-horizon-journey)
 - [Horizon / horizon-links](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimThemes-horizon-horizon-links)
 - [Horizon / horizon-navigation](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimThemes-horizon-horizon-navigation)
 - [Horizon / horizon-operations-style](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimThemes-horizon-horizon-operations-style)

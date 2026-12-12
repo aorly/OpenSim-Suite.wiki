@@ -1,4 +1,4 @@
-[OpenSimThemes](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimThemes) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/de1d9725b9b53b9f276ca0e2cc85ee66ff556c63/modules/OpenSimThemes/Resources/themes/horizon/horizon-workflow.blade.php)
+[OpenSimThemes](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimThemes) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/09ed68c388e6c82c3c3037f6a655763135a50b40/modules/OpenSimThemes/Resources/themes/horizon/horizon-workflow.blade.php)
 
 `modules/OpenSimThemes/Resources/themes/horizon/horizon-workflow.blade.php`
 
@@ -22,6 +22,19 @@ document.addEventListener('DOMContentLoaded',()=>{
             nav.append(link);
         });
         (main.querySelector('#sbapiform,#hz-report')||headers[0].closest('.row')||headers[0]).before(nav);
+    }
+    const plan=main.querySelector('#sbapiform');
+    if(plan){
+        const names={altn:'Alternate ICAO',fl:'Cruise flight level',callsign:'ATC callsign',contpct:'Contingency fuel',
+            resvrule:'Reserve fuel',find_sidstar:'Find departure and arrival procedures',stepclimbs:'Step climbs',
+            etops:'ETOPS planning',planformat:'Briefing format',units:'Weight units',navlog:'Navigation log',
+            tlr:'Takeoff and landing report',notams:'Airport NOTAMs',firnot:'Airspace NOTAMs',maps:'Flight maps'};
+        for(const [key,name] of Object.entries(names)){
+            const field=plan.querySelector('[name="'+key+'"]:not([type=hidden])');
+            if(field)field.setAttribute('aria-label',name);
+        }
+        const generate=plan.querySelector('input[type=button][value="Generate"]');
+        if(generate)generate.value='Generate SimBrief briefing';
     }
     const select=main.querySelector('#download_fms_select');
     if(select && select.options.length>6){

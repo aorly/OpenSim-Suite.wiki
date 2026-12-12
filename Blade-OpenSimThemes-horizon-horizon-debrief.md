@@ -1,4 +1,4 @@
-[OpenSimThemes](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimThemes) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/de1d9725b9b53b9f276ca0e2cc85ee66ff556c63/modules/OpenSimThemes/Resources/themes/horizon/horizon-debrief.blade.php)
+[OpenSimThemes](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimThemes) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/09ed68c388e6c82c3c3037f6a655763135a50b40/modules/OpenSimThemes/Resources/themes/horizon/horizon-debrief.blade.php)
 
 `modules/OpenSimThemes/Resources/themes/horizon/horizon-debrief.blade.php`
 
@@ -13,7 +13,13 @@ View reference `Horizon / horizon-debrief`
         @endforeach
     </dl>
     @if(isset($context['metrics']['Cabin satisfaction']))
-        <small class="hz-sub">Cabin satisfaction comes from the simulated cabin review.</small>
+        <details class="mt-2">
+            <summary>Simulated cabin review · {{ $context['cabin']['count'] }} passengers</summary>
+            <p class="mt-2">{{ $context['cabin']['comment'] ?: 'No written feedback recorded.' }}</p>
+            @if(isset($context['actions']['paxexperience.flight']))
+                <a href="{{ $context['actions']['paxexperience.flight'][0] }}">Full cabin review →</a>
+            @endif
+        </details>
     @endif
 </section>
 ```

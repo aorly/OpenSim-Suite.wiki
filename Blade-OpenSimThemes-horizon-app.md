@@ -1,4 +1,4 @@
-[OpenSimThemes](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimThemes) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/de1d9725b9b53b9f276ca0e2cc85ee66ff556c63/modules/OpenSimThemes/Resources/themes/horizon/app.blade.php)
+[OpenSimThemes](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimThemes) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/09ed68c388e6c82c3c3037f6a655763135a50b40/modules/OpenSimThemes/Resources/themes/horizon/app.blade.php)
 
 `modules/OpenSimThemes/Resources/themes/horizon/app.blade.php`
 
@@ -65,6 +65,9 @@ View reference `Horizon / app`
             @include('flash.message')
             @auth
                 @if(app()->bound('horizon.desk') && class_exists(\Modules\OpenSimThemes\Services\PilotContext::class))
+                    @if(request()->routeIs('frontend.flights.*','frontend.simbrief.*','frontend.livemap.index','frontend.pireps.show','opensimdispatch.index','loadsheet.index','standplan.index','opensimacars.debrief.show'))
+                        @include('horizon-journey')
+                    @endif
                     @include('horizon-context')
                 @endif
             @endauth
