@@ -1,4 +1,4 @@
-[OpenSimThemes](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimThemes) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/adf2bdf2441234130a3ed4df6be7a776821e9c10/modules/OpenSimThemes/Resources/themes/horizon/horizon-operations-style.blade.php)
+[OpenSimThemes](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimThemes) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/de1d9725b9b53b9f276ca0e2cc85ee66ff556c63/modules/OpenSimThemes/Resources/themes/horizon/horizon-operations-style.blade.php)
 
 `modules/OpenSimThemes/Resources/themes/horizon/horizon-operations-style.blade.php`
 
@@ -80,5 +80,18 @@ View reference `Horizon / horizon-operations-style`
 .hz .leaflet-container .leaflet-left{left:0}
 .hz .leaflet-container .leaflet-control{pointer-events:auto}
 .hz .leaflet-container .leaflet-control-zoom a{display:grid;place-items:center;width:34px;height:34px;background:var(--paper);color:var(--ink)}
+.hz-tail-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:10px}
+.hz-tail-grid label{display:flex;align-items:center;gap:12px;padding:15px;background:var(--sky);border-radius:12px;cursor:pointer}
+.hz-tail-grid label:has(:checked){box-shadow:inset 0 0 0 2px var(--link)}
+.hz-tail-grid small{display:block;color:var(--quiet)}
+.hz-tail-grid [hidden]{display:none!important}
+.hz-account{overflow-wrap:anywhere}
+.hz-account summary{cursor:pointer;padding:8px 0;color:var(--link)}
+.hz .hz-jump a{background:var(--action);color:white;white-space:normal}
+.hz #hz-report .card,.hz #sbapiform .card{scroll-margin-top:85px}
+.hz :is(#hz-report,#sbapiform) .card-body{overflow-x:auto}
+.hz #hz-report .card-body:has(.ts-wrapper){overflow:visible}
+.hz [data-hz-page^="frontend.simbrief"] :is(pre,img){max-width:100%}
+.hz [data-hz-page^="frontend.simbrief"] pre{overflow:auto;max-height:70vh}
 </style>
 ```

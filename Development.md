@@ -24,4 +24,4 @@ Preserve original source and asset notices. The migration inventory is not a bla
 
 Run `python tools/build_wiki.py NEW_EMPTY_DIRECTORY` after committing source changes. Review the generated Markdown before copying it into the Wiki checkout. Preserve unrelated pages. Review renamed or retired templates separately.
 
-[Full README](https://github.com/aorly/OpenSim-Suite/blob/adf2bdf2441234130a3ed4df6be7a776821e9c10/README.md) · [Compatibility audit](https://github.com/aorly/OpenSim-Suite/blob/adf2bdf2441234130a3ed4df6be7a776821e9c10/compatibility.json)
+[Full README](https://github.com/aorly/OpenSim-Suite/blob/de1d9725b9b53b9f276ca0e2cc85ee66ff556c63/README.md) · [Compatibility audit](https://github.com/aorly/OpenSim-Suite/blob/de1d9725b9b53b9f276ca0e2cc85ee66ff556c63/compatibility.json)

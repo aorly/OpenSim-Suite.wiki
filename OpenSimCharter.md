@@ -2,7 +2,7 @@ Pilot mission board, private bookings, operator-entered runway screening, genera
 
 [All modules](https://github.com/aorly/OpenSim-Suite/wiki/Blade)
 
-View namespace **opensimcharter** · [Module source](https://github.com/aorly/OpenSim-Suite/tree/adf2bdf2441234130a3ed4df6be7a776821e9c10/modules/OpenSimCharter)
+View namespace **opensimcharter** · [Module source](https://github.com/aorly/OpenSim-Suite/tree/de1d9725b9b53b9f276ca0e2cc85ee66ff556c63/modules/OpenSimCharter)
 
 - [opensimcharter::admin.audit](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimCharter-admin-audit)
 - [opensimcharter::admin.generate](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimCharter-admin-generate)

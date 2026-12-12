@@ -2,7 +2,7 @@
 
 Browse the full template source by module. The final row contains test fixtures. The application still loads its templates from each module's **Resources/views** directory. Edit the repository and regenerate these pages when templates change.
 
-Revision [adf2bdf2](https://github.com/aorly/OpenSim-Suite/commit/adf2bdf2441234130a3ed4df6be7a776821e9c10)
+Revision [de1d9725](https://github.com/aorly/OpenSim-Suite/commit/de1d9725b9b53b9f276ca0e2cc85ee66ff556c63)
 
 | Module | Views | Purpose |
 |---|---:|---|
@@ -14,7 +14,7 @@ Revision [adf2bdf2](https://github.com/aorly/OpenSim-Suite/commit/adf2bdf2441234
 | [OpenSimAtlas](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimAtlas) | 2 | Passport stamps from accepted reports and suggestions from today’s operating calendar |
 | [OpenSimStandplan](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimStandplan) | 3 | Administrator-managed gates, paired stand requests, release and expiry against stock bookings |
 | [OpenSimLoadsheet](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimLoadsheet) | 2 | Booking-based payload estimates, simulated consignments and private manifest history |
-| [OpenSimHangar](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimHangar) | 3 | Fleet registry, airline selection, aircraft profiles, photo uploads and subfleet templates |
+| [OpenSimHangar](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimHangar) | 4 | Fleet registry, airline selection, aircraft profiles, photo uploads and subfleet templates |
 | [OpenSimRoster](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimRoster) | 3 | Connected monthly assignments with eligibility checks and accepted-report reconciliation |
 | [OpenSimDispatch](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimDispatch) | 6 | Private free-route bookings, local airport lookup, fare capacity and aircraft checks |
 | [OpenSimDeadhead](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimDeadhead) | 9 | Pilot jumpseat quotes, passenger movement and receipts |
@@ -22,6 +22,6 @@ Revision [adf2bdf2](https://github.com/aorly/OpenSim-Suite/commit/adf2bdf2441234
 | [OpenSimCharter](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimCharter) | 12 | Pilot mission board, private bookings, operator-entered runway screening, generation and administration |
 | [OpenSimOperations](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimOperations) | 2 | Points, retry queue, pilot defects, maintenance work orders and funded automation |
 | [OpenSimChallenges](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimChallenges) | 2 | Tours, group flights, hour and flight targets, awards and progress |
-| [OpenSimThemes](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimThemes) | 27 | Pilot theme installation, layout selection and Horizon styles |
+| [OpenSimThemes](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimThemes) | 35 | Pilot theme installation, layout selection and Horizon styles |
 | [OpenSimAcars](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimAcars) | 13 | Desktop API, dispatch, telemetry, debrief, pilot scenery inventory, rules and branding |
 | [Test-layouts](https://github.com/aorly/OpenSim-Suite/wiki/Test-layouts) | 2 | Test fixtures only. Do not install these layouts. |

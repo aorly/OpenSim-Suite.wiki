@@ -1,4 +1,4 @@
-[OpenSimThemes](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimThemes) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/adf2bdf2441234130a3ed4df6be7a776821e9c10/modules/OpenSimThemes/Resources/themes/horizon/app.blade.php)
+[OpenSimThemes](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimThemes) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/de1d9725b9b53b9f276ca0e2cc85ee66ff556c63/modules/OpenSimThemes/Resources/themes/horizon/app.blade.php)
 
 `modules/OpenSimThemes/Resources/themes/horizon/app.blade.php`
 
@@ -68,6 +68,9 @@ View reference `Horizon / app`
                     @include('horizon-context')
                 @endif
             @endauth
+            @if(request()->routeIs('frontend.simbrief.generate','frontend.simbrief.briefing'))
+                @include('horizon-plan')
+            @endif
             @yield('content')
         </main>
         <footer class="hz-footer"><span>© {{ date('Y') }} {{ config('app.name') }}</span><span>Powered by <a href="https://phpvms.net">phpVMS</a></span></footer>
@@ -92,6 +95,9 @@ View reference `Horizon / app`
     </script>
     @include('horizon-navigation')
     @yield('scripts')
+    @if(request()->routeIs('frontend.simbrief.generate','frontend.simbrief.briefing','frontend.pireps.create','frontend.pireps.edit'))
+        @include('horizon-workflow')
+    @endif
     @if($tag = setting('general.google_analytics_id'))
         <script async src="https://www.googletagmanager.com/gtag/js?id={{ $tag }}"></script>
         <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config',@json($tag));</script>
