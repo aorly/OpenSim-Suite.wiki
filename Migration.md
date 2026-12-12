@@ -23,4 +23,4 @@ The table describes source ports. A successful fresh installation does not estab
 | `TypeRatingExams` | [OpenSimAcademy](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimAcademy) | Administrator-configured exams, certificates and transactional linked-qualification awards |
 | `JetsGoAcars` | [OpenSimAcars](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimAcars) | Preserves desktop API paths and tables. Excludes the standalone updater and hosted navigation integration. Test desktop tracking before rollout. |
 
-[Pending checks by module](https://github.com/aorly/OpenSim-Suite/blob/2d49d896912739865e77134cc647060087a993ed/suite.json)
+[Pending checks by module](https://github.com/aorly/OpenSim-Suite/blob/738176b928326bf9d30ce29eb96330e75ddf9e2b/suite.json)

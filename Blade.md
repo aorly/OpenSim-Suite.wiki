@@ -2,11 +2,11 @@
 
 Browse the full template source by module. The final row contains test fixtures. The application still loads its templates from each module's **Resources/views** directory. Edit the repository and regenerate these pages when templates change.
 
-Revision [2d49d896](https://github.com/aorly/OpenSim-Suite/commit/2d49d896912739865e77134cc647060087a993ed)
+Revision [738176b9](https://github.com/aorly/OpenSim-Suite/commit/738176b928326bf9d30ce29eb96330e75ddf9e2b)
 
 | Module | Views | Purpose |
 |---|---:|---|
-| [OpenSimCore](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimCore) | 4 | Shared services, capability registration and dependency diagnostics |
+| [OpenSimCore](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimCore) | 6 | Shared services, capability registration and dependency diagnostics |
 | [OpenSimCrewlink](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimCrewlink) | 3 | Shared cockpit pairing, stock Blade pages, migrations and ownership checks |
 | [OpenSimAcademy](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimAcademy) | 6 | Administrator-configured exams, certificates and transactional linked-qualification awards |
 | [OpenSimCabin](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimCabin) | 3 | Estimated cabin feedback, stock Blade pages, private report access and repeatable generation |

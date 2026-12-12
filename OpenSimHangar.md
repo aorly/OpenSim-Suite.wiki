@@ -2,7 +2,7 @@ Fleet registry, airline selection, aircraft profiles, photo uploads and subfleet
 
 [All modules](https://github.com/aorly/OpenSim-Suite/wiki/Blade)
 
-View namespace **opensimhangar** · [Module source](https://github.com/aorly/OpenSim-Suite/tree/2d49d896912739865e77134cc647060087a993ed/modules/OpenSimHangar)
+View namespace **opensimhangar** · [Module source](https://github.com/aorly/OpenSim-Suite/tree/738176b928326bf9d30ce29eb96330e75ddf9e2b/modules/OpenSimHangar)
 
 - [opensimhangar::admin.index](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimHangar-admin-index)
 - [opensimhangar::admin.specifications](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimHangar-admin-specifications)

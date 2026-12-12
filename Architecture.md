@@ -2,9 +2,9 @@
 
 OpenSimCore registers shared services and exposes the pilot menu and administrator diagnostics. Feature providers load their own routes, migrations and Blade namespaces. The menu checks registered routes. Keep authorization in the route middleware and controller.
 
-* [Core services](https://github.com/aorly/OpenSim-Suite/tree/2d49d896912739865e77134cc647060087a993ed/modules/OpenSimCore/Services) cover the operating calendar, bookings, pilot fleet, current flight, private flights, station distances and travel ledger.
-* [Capability registry](https://github.com/aorly/OpenSim-Suite/blob/2d49d896912739865e77134cc647060087a993ed/modules/OpenSimCore/Services/CapabilityRegistry.php) connects optional providers. Check for a missing provider before using it.
-* [Airport reference](https://github.com/aorly/OpenSim-Suite/blob/2d49d896912739865e77134cc647060087a993ed/modules/OpenSimCore/Services/HostAirportReference.php) uses host airport records. The suite ships without AIRAC data. Charter operators supply their own permitted runway records.
+* [Core services](https://github.com/aorly/OpenSim-Suite/tree/738176b928326bf9d30ce29eb96330e75ddf9e2b/modules/OpenSimCore/Services) cover the operating calendar, bookings, pilot fleet, current flight, private flights, station distances and travel ledger.
+* [Capability registry](https://github.com/aorly/OpenSim-Suite/blob/738176b928326bf9d30ce29eb96330e75ddf9e2b/modules/OpenSimCore/Services/CapabilityRegistry.php) connects optional providers. Check for a missing provider before using it.
+* [Airport reference](https://github.com/aorly/OpenSim-Suite/blob/738176b928326bf9d30ce29eb96330e75ddf9e2b/modules/OpenSimCore/Services/HostAirportReference.php) uses host airport records. The suite ships without AIRAC data. Charter operators supply their own permitted runway records.
 
 ## Pilot scenery
 
@@ -14,7 +14,7 @@ Add this link to a signed-in pilot profile where `$user` is the displayed pilot.
 @includeIf('opensimacars::partials.scenery-link', ['profileUser' => $user])
 ```
 
-[Scenery inventory](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimAcars-partials-scenery-tab) represents a pilot's simulator scan. [Nearest stand lookup](https://github.com/aorly/OpenSim-Suite/blob/2d49d896912739865e77134cc647060087a993ed/modules/OpenSimAcars/Services/AcarsAirportGeometryService.php) uses an optional `airport.geometry` provider. Inventory alone supplies no airport shapes.
+[Scenery inventory](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimAcars-partials-scenery-tab) represents a pilot's simulator scan. [Nearest stand lookup](https://github.com/aorly/OpenSim-Suite/blob/738176b928326bf9d30ce29eb96330e75ddf9e2b/modules/OpenSimAcars/Services/AcarsAirportGeometryService.php) uses an optional `airport.geometry` provider. Inventory alone supplies no airport shapes.
 
 ## Optional React integration
 
