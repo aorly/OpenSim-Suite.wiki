@@ -1,4 +1,4 @@
-[OpenSimThemes](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimThemes) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/725fc1ee15fc9396c6cbfc43a82020ca07e36290/modules/OpenSimThemes/Resources/themes/horizon/flights/index.blade.php)
+[OpenSimThemes](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimThemes) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/65645fad82c8c239de55ad8b8848fc58c5cd5828/modules/OpenSimThemes/Resources/themes/horizon/flights/index.blade.php)
 
 `modules/OpenSimThemes/Resources/themes/horizon/flights/index.blade.php`
 
@@ -9,6 +9,13 @@ View reference `Horizon / flights.index`
 @section('title',trans_choice('common.flight',2))
 @section('content')
     <div class="hz-line"><h1>Find a flight</h1>@include('flights.nav')</div>
+    @if(app()->bound('horizon.desk'))
+        <nav class="hz-context" aria-label="Flight options">
+            @foreach((app('horizon.desk')->groups()['Choose a flight']??[]) as $name=>[$title,$icon])
+                <a href="{{ route($name) }}"><i class="bi bi-{{ $icon }}"></i> {{ $title }}</a>
+            @endforeach
+        </nav>
+    @endif
     <details class="hz-panel hz-filters" open>
         <summary><i class="bi bi-sliders"></i> @lang('flights.search')</summary>
         @include('flights.search')

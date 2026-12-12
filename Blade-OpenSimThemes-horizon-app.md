@@ -1,4 +1,4 @@
-[OpenSimThemes](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimThemes) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/725fc1ee15fc9396c6cbfc43a82020ca07e36290/modules/OpenSimThemes/Resources/themes/horizon/app.blade.php)
+[OpenSimThemes](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimThemes) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/65645fad82c8c239de55ad8b8848fc58c5cd5828/modules/OpenSimThemes/Resources/themes/horizon/app.blade.php)
 
 `modules/OpenSimThemes/Resources/themes/horizon/app.blade.php`
 
@@ -13,7 +13,7 @@ View reference `Horizon / app`
     <meta name="base-url" content="{{ url('') }}">
     <meta name="api-key" content="{{ auth()->user()?->api_key }}">
     <meta name="csrf-token" content="{{ csrf_token() }}">
-    <title>@yield('title') · {{ config('app.name') }}</title>
+    <title>@yield('title', request()->routeIs('standplan.*') ? 'Gate assignments' : (request()->routeIs('loadsheet.*') ? 'Cargo planner' : 'Pilot centre')) · {{ config('app.name') }}</title>
     <link rel="icon" href="{{ public_asset('/assets/img/favicon.png') }}">
     <script>
         try {
@@ -36,6 +36,7 @@ View reference `Horizon / app`
             ['primary'=>'#142B4D','accent'=>'#FFAE67','action'=>'#1756C5','radius'=>18,'density'=>'regular'];
     @endphp
     @include('horizon-style')
+    @include('horizon-operations-style')
 </head>
 <body class="hz hz-{{ $hzNav['layout'] }}">
     <a class="visually-hidden-focusable" href="#hz-main">Skip to content</a>
@@ -44,9 +45,14 @@ View reference `Horizon / app`
         <header class="hz-bar">
             <button type="button" class="hz-icon d-lg-none" data-bs-toggle="offcanvas" data-bs-target="#hz-nav" aria-controls="hz-nav" aria-label="Open menu"><i class="bi bi-list"></i></button>
             @if($hzNav['logo'])<a class="d-lg-none" href="{{ url('/') }}"><img class="hz-small-logo" src="{{ $hzNav['logo'] }}" alt="{{ $hzBrand }}"></a>@endif
-            <strong>@yield('title')</strong>
+            <strong>@yield('title', request()->routeIs('standplan.*') ? 'Gate assignments' : (request()->routeIs('loadsheet.*') ? 'Cargo planner' : 'Pilot centre'))</strong>
             <time class="ms-auto" id="hz-clock">{{ gmdate('H:i') }} UTC</time>
-            <button type="button" class="hz-icon" id="hz-mode" aria-label="Switch light and dark mode"><i class="bi bi-circle-half"></i></button>
+            @auth
+                @if(app()->bound('horizon.desk'))
+                    @include('horizon-tools',['hzGroups'=>app('horizon.desk')->groups()])
+                @endif
+            @endauth
+            <button type="button" class="hz-icon" id="hz-mode"  aria-label="Switch light and dark mode"><i class="bi bi-circle-half"></i></button>
             @auth
                 <a class="hz-user" href="{{ route('frontend.profile.index') }}" aria-label="@lang('common.profile')">
                     <i class="bi bi-person-circle"></i><span class="d-none d-md-inline">{{ auth()->user()->name_private }}</span>
@@ -57,6 +63,21 @@ View reference `Horizon / app`
         </header>
         <main class="hz-main" id="hz-main">
             @include('flash.message')
+            @auth
+                @if(app()->bound('horizon.desk'))
+                    @foreach(app('horizon.desk')->groups() as $heading=>$links)
+                        @if(count($links)>1 && isset($links[request()->route()?->getName()]))
+                            <nav class="hz-context" aria-label="{{ $heading }}">
+                                @foreach($links as $name=>[$title,$icon])
+                                    @unless(request()->routeIs($name))
+                                        <a href="{{ route($name) }}"><i class="bi bi-{{ $icon }}"></i> {{ $title }}</a>
+                                    @endunless
+                                @endforeach
+                            </nav>
+                        @endif
+                    @endforeach
+                @endif
+            @endauth
             @yield('content')
         </main>
         <footer class="hz-footer"><span>© {{ date('Y') }} {{ config('app.name') }}</span><span>Powered by <a href="https://phpvms.net">phpVMS</a></span></footer>

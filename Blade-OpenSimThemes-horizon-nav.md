@@ -1,4 +1,4 @@
-[OpenSimThemes](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimThemes) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/725fc1ee15fc9396c6cbfc43a82020ca07e36290/modules/OpenSimThemes/Resources/themes/horizon/nav.blade.php)
+[OpenSimThemes](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimThemes) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/65645fad82c8c239de55ad8b8848fc58c5cd5828/modules/OpenSimThemes/Resources/themes/horizon/nav.blade.php)
 
 `modules/OpenSimThemes/Resources/themes/horizon/nav.blade.php`
 
@@ -25,7 +25,7 @@ View reference `Horizon / nav`
             <div class="hz-drop"></div>
         </details>
         <details id="hz-tools" class="mt-auto" open>
-            <summary><i class="bi bi-three-dots"></i> Tools</summary>
+            <summary><i class="bi bi-three-dots"></i> Account</summary>
             <div class="hz-drop">
             @can('access_admin')
                 <a href="{{ url('/admin') }}"><i class="bi bi-gear"></i>@lang('common.administration')</a>

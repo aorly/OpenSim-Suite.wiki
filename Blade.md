@@ -2,7 +2,7 @@
 
 Browse the full template source by module. The final row contains test fixtures. The application still loads its templates from each module's **Resources/views** directory. Edit the repository and regenerate these pages when templates change.
 
-Revision [725fc1ee](https://github.com/aorly/OpenSim-Suite/commit/725fc1ee15fc9396c6cbfc43a82020ca07e36290)
+Revision [65645fad](https://github.com/aorly/OpenSim-Suite/commit/65645fad82c8c239de55ad8b8848fc58c5cd5828)
 
 | Module | Views | Purpose |
 |---|---:|---|
@@ -22,6 +22,6 @@ Revision [725fc1ee](https://github.com/aorly/OpenSim-Suite/commit/725fc1ee15fc93
 | [OpenSimCharter](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimCharter) | 12 | Pilot mission board, private bookings, operator-entered runway screening, generation and administration |
 | [OpenSimOperations](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimOperations) | 2 | Points, retry queue, pilot defects, maintenance work orders and funded automation |
 | [OpenSimChallenges](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimChallenges) | 2 | Tours, group flights, hour and flight targets, awards and progress |
-| [OpenSimThemes](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimThemes) | 14 | Pilot theme installation, layout selection and Horizon styles |
+| [OpenSimThemes](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimThemes) | 18 | Pilot theme installation, layout selection and Horizon styles |
 | [OpenSimAcars](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimAcars) | 13 | Desktop API, dispatch, telemetry, debrief, pilot scenery inventory, rules and branding |
 | [Test-layouts](https://github.com/aorly/OpenSim-Suite/wiki/Test-layouts) | 2 | Test fixtures only. Do not install these layouts. |

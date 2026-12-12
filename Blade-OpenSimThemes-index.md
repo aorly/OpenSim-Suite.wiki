@@ -1,4 +1,4 @@
-[OpenSimThemes](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimThemes) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/725fc1ee15fc9396c6cbfc43a82020ca07e36290/modules/OpenSimThemes/Resources/views/index.blade.php)
+[OpenSimThemes](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimThemes) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/65645fad82c8c239de55ad8b8848fc58c5cd5828/modules/OpenSimThemes/Resources/views/index.blade.php)
 
 `modules/OpenSimThemes/Resources/views/index.blade.php`
 
@@ -15,6 +15,17 @@ View reference `opensimthemes::index`
 @section('os_body')
 @if(session('theme_result'))<p role="status">{{ session('theme_result') }}</p>@endif
 @foreach($errors->all() as $message)<p role="alert" class="alert alert-danger">{{ $message }}</p>@endforeach
+@php($planning=app('horizon.desk')->planning())
+<section class="os-panel">
+    <div class="os-actions">
+        <h2>SimBrief</h2>
+        <span class="os-tag {{ $planning['configured']?'os-good':'os-bad' }}">{{ $planning['configured']?'Configured':'Setup required' }}</span>
+        <a href="{{ url('/admin/settings') }}">phpVMS settings ↗</a>
+    </div>
+    <p>{{ $planning['routes']?'Planning routes installed.':'Planning routes missing.' }}
+        {{ $planning['key']?'API key present. Credentials have not been tested.':'Add a SimBrief API key in phpVMS settings to enable planning.' }}
+        {{ $planning['bids']?'Only booked flights can be planned.':'' }}</p>
+</section>
 <section class="os-panel">
     <h2>Website layout</h2>
     <div class="os-actions">
