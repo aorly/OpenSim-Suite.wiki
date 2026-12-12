@@ -1,4 +1,4 @@
-[OpenSimHangar](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimHangar) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/09ed68c388e6c82c3c3037f6a655763135a50b40/modules/OpenSimHangar/Resources/views/fleet.blade.php)
+[OpenSimHangar](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimHangar) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/06557b0891b92470dd9e6277c46d88d22ed81e65/modules/OpenSimHangar/Resources/views/fleet.blade.php)
 
 `modules/OpenSimHangar/Resources/views/fleet.blade.php`
 
@@ -39,6 +39,20 @@ View reference `opensimhangar::fleet`
                                     <a href="{{ route('frontend.airports.show',[$tail->airport_id]) }}">{{ $tail->airport_id }}</a>
                                 @endif
                                 <p class="mt-2">{{ $reasons[$tail->id] ?? 'Available for route checks' }}</p>
+                                @if($history!==null)
+                                    <details class="mb-3">
+                                        <summary>Recent maintenance</summary>
+                                        @forelse($history->get($tail->id,[]) as $work)
+                                            <div class="mt-2">
+                                                <strong>{{ ucfirst(str_replace('_',' ',$work->kind)) }}</strong>
+                                                <div>{{ $work->status==='completed'?'Completed':'In progress since' }}
+                                                    {{ $work->status==='completed'?($work->completed_at ?: '· date unavailable'):$work->started_at }}</div>
+                                            </div>
+                                        @empty
+                                            <p>No recorded maintenance for this aircraft.</p>
+                                        @endforelse
+                                    </details>
+                                @endif
                                 @if(!$reasons[$tail->id])
                                     <a href="{{ route('frontend.flights.search',['dep_icao'=>$station,'subfleet_id'=>$tail->subfleet_id]) }}">Find flights for this subfleet</a>
                                 @elseif($tail->airport_id && $tail->airport_id !== $station && app('router')->has('opensimdeadhead.index'))

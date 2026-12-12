@@ -2,7 +2,7 @@ Pilot theme installation, layout selection and Horizon styles
 
 [All modules](https://github.com/aorly/OpenSim-Suite/wiki/Blade)
 
-View namespace **opensimthemes** · [Module source](https://github.com/aorly/OpenSim-Suite/tree/09ed68c388e6c82c3c3037f6a655763135a50b40/modules/OpenSimThemes)
+View namespace **opensimthemes** · [Module source](https://github.com/aorly/OpenSim-Suite/tree/06557b0891b92470dd9e6277c46d88d22ed81e65/modules/OpenSimThemes)
 
 - [Horizon / airports.show](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimThemes-horizon-airports-show)
 - [Horizon / app](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimThemes-horizon-app)
@@ -20,11 +20,13 @@ View namespace **opensimthemes** · [Module source](https://github.com/aorly/Ope
 - [Horizon / horizon-context](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimThemes-horizon-horizon-context)
 - [Horizon / horizon-debrief](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimThemes-horizon-horizon-debrief)
 - [Horizon / horizon-filter](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimThemes-horizon-horizon-filter)
+- [Horizon / horizon-join](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimThemes-horizon-horizon-join)
 - [Horizon / horizon-journey](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimThemes-horizon-horizon-journey)
 - [Horizon / horizon-links](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimThemes-horizon-horizon-links)
 - [Horizon / horizon-navigation](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimThemes-horizon-horizon-navigation)
 - [Horizon / horizon-operations-style](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimThemes-horizon-horizon-operations-style)
 - [Horizon / horizon-plan](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimThemes-horizon-horizon-plan)
+- [Horizon / horizon-registration](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimThemes-horizon-horizon-registration)
 - [Horizon / horizon-sky](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimThemes-horizon-horizon-sky)
 - [Horizon / horizon-style](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimThemes-horizon-horizon-style)
 - [Horizon / horizon-tools](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimThemes-horizon-horizon-tools)
@@ -38,6 +40,8 @@ View namespace **opensimthemes** · [Module source](https://github.com/aorly/Ope
 - [Horizon / profile.edit](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimThemes-horizon-profile-edit)
 - [Horizon / profile.index](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimThemes-horizon-profile-index)
 - [Horizon / users.index](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimThemes-horizon-users-index)
+- [opensimthemes::career](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimThemes-career)
 - [opensimthemes::index](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimThemes-index)
 - [opensimthemes::navigation](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimThemes-navigation)
 - [opensimthemes::rows](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimThemes-rows)
+- [opensimthemes::statistics](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimThemes-statistics)

@@ -2,7 +2,7 @@ Booking-based payload estimates, simulated consignments and private manifest his
 
 [All modules](https://github.com/aorly/OpenSim-Suite/wiki/Blade)
 
-View namespace **opensimloadsheet** · [Module source](https://github.com/aorly/OpenSim-Suite/tree/09ed68c388e6c82c3c3037f6a655763135a50b40/modules/OpenSimLoadsheet)
+View namespace **opensimloadsheet** · [Module source](https://github.com/aorly/OpenSim-Suite/tree/06557b0891b92470dd9e6277c46d88d22ed81e65/modules/OpenSimLoadsheet)
 
 - [opensimloadsheet::index](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimLoadsheet-index)
 - [opensimloadsheet::planner](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimLoadsheet-planner)

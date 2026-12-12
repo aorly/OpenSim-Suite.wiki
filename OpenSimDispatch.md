@@ -2,7 +2,7 @@ Private free-route bookings, local airport lookup, fare capacity and aircraft ch
 
 [All modules](https://github.com/aorly/OpenSim-Suite/wiki/Blade)
 
-View namespace **opensimdispatch** · [Module source](https://github.com/aorly/OpenSim-Suite/tree/09ed68c388e6c82c3c3037f6a655763135a50b40/modules/OpenSimDispatch)
+View namespace **opensimdispatch** · [Module source](https://github.com/aorly/OpenSim-Suite/tree/06557b0891b92470dd9e6277c46d88d22ed81e65/modules/OpenSimDispatch)
 
 - [opensimdispatch::admin](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimDispatch-admin)
 - [opensimdispatch::index](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimDispatch-index)

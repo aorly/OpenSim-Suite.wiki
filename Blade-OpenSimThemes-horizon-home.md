@@ -1,4 +1,4 @@
-[OpenSimThemes](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimThemes) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/09ed68c388e6c82c3c3037f6a655763135a50b40/modules/OpenSimThemes/Resources/themes/horizon/home.blade.php)
+[OpenSimThemes](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimThemes) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/06557b0891b92470dd9e6277c46d88d22ed81e65/modules/OpenSimThemes/Resources/themes/horizon/home.blade.php)
 
 `modules/OpenSimThemes/Resources/themes/horizon/home.blade.php`
 
@@ -20,6 +20,16 @@ View reference `Horizon / home`
             <a class="hz-bids" href="{{ route('frontend.livemap.index') }}">Live map</a>
         </div>
     </section>
+    @guest
+        @include('horizon-join')
+    @else
+        @if(app('router')->has('opensimthemes.career'))
+            <nav class="hz-context" aria-label="Pilot activity">
+                <a href="{{ route('opensimthemes.career') }}">My career →</a>
+                <a href="{{ route('opensimthemes.statistics') }}">Airline statistics →</a>
+            </nav>
+        @endif
+    @endguest
     <section class="hz-panel">
         <div class="hz-line"><h2>@lang('common.newestpilots')</h2><a href="{{ route('frontend.pilots.index') }}">All pilots ↗</a></div>
         <div class="hz-crew">

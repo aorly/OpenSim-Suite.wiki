@@ -33,7 +33,7 @@ OpenSimCore and 17 features are available for development testing on phpVMS 7.0.
 | [OpenSimCharter](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimCharter) | 12 | Pilot mission board, private bookings, operator-entered runway screening, generation and administration |
 | [OpenSimOperations](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimOperations) | 2 | Points, retry queue, pilot defects, maintenance work orders and funded automation |
 | [OpenSimChallenges](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimChallenges) | 2 | Tours, group flights, hour and flight targets, awards and progress |
-| [OpenSimThemes](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimThemes) | 37 | Pilot theme installation, layout selection and Horizon styles |
+| [OpenSimThemes](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimThemes) | 41 | Pilot theme installation, layout selection and Horizon styles |
 | [OpenSimAcars](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimAcars) | 14 | Desktop API, dispatch, telemetry, debrief, pilot scenery inventory, rules and branding |
 
 [Source repository](https://github.com/aorly/OpenSim-Suite)

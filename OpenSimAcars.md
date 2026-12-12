@@ -2,7 +2,7 @@ Desktop API, dispatch, telemetry, debrief, pilot scenery inventory, rules and br
 
 [All modules](https://github.com/aorly/OpenSim-Suite/wiki/Blade)
 
-View namespace **opensimacars** · [Module source](https://github.com/aorly/OpenSim-Suite/tree/09ed68c388e6c82c3c3037f6a655763135a50b40/modules/OpenSimAcars)
+View namespace **opensimacars** · [Module source](https://github.com/aorly/OpenSim-Suite/tree/06557b0891b92470dd9e6277c46d88d22ed81e65/modules/OpenSimAcars)
 
 - [opensimacars::admin.branding](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimAcars-admin-branding)
 - [opensimacars::admin.index](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimAcars-admin-index)

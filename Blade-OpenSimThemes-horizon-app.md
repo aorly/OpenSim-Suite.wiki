@@ -1,4 +1,4 @@
-[OpenSimThemes](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimThemes) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/09ed68c388e6c82c3c3037f6a655763135a50b40/modules/OpenSimThemes/Resources/themes/horizon/app.blade.php)
+[OpenSimThemes](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimThemes) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/06557b0891b92470dd9e6277c46d88d22ed81e65/modules/OpenSimThemes/Resources/themes/horizon/app.blade.php)
 
 `modules/OpenSimThemes/Resources/themes/horizon/app.blade.php`
 
@@ -74,7 +74,17 @@ View reference `Horizon / app`
             @if(request()->routeIs('frontend.simbrief.generate','frontend.simbrief.briefing'))
                 @include('horizon-plan')
             @endif
+            @guest
+                @if(request()->is('register'))
+                    @include('horizon-join')
+                @endif
+            @endguest
             @yield('content')
+            @guest
+                @if(request()->is('register'))
+                    @include('horizon-registration')
+                @endif
+            @endguest
         </main>
         <footer class="hz-footer"><span>© {{ date('Y') }} {{ config('app.name') }}</span><span>Powered by <a href="https://phpvms.net">phpVMS</a></span></footer>
     </div>

@@ -2,7 +2,7 @@ Passport stamps from accepted reports and suggestions from today’s operating c
 
 [All modules](https://github.com/aorly/OpenSim-Suite/wiki/Blade)
 
-View namespace **pilotpassport** · [Module source](https://github.com/aorly/OpenSim-Suite/tree/09ed68c388e6c82c3c3037f6a655763135a50b40/modules/OpenSimAtlas)
+View namespace **pilotpassport** · [Module source](https://github.com/aorly/OpenSim-Suite/tree/06557b0891b92470dd9e6277c46d88d22ed81e65/modules/OpenSimAtlas)
 
 - [pilotpassport::history](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimAtlas-history)
 - [pilotpassport::index](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimAtlas-index)
