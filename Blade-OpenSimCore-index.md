@@ -1,4 +1,4 @@
-[OpenSimCore](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimCore) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/06557b0891b92470dd9e6277c46d88d22ed81e65/modules/OpenSimCore/Resources/views/index.blade.php)
+[OpenSimCore](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimCore) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/29db630bfdea0b78b7a2b70b5d0fe3e964e35964/modules/OpenSimCore/Resources/views/index.blade.php)
 
 `modules/OpenSimCore/Resources/views/index.blade.php`
 
@@ -9,6 +9,7 @@ View reference `opensimcore::index`
 @section('title', 'Suite overview')
 @section('os_intro')Check module availability, shared services and optional connections.@endsection
 @section('os_actions')
+<a class="btn-primary" href="{{ route('opensim.admin.setup') }}">Setup guide</a>
 @if(app('router')->has('opensimthemes.admin.index'))
 <a href="{{ route('opensimthemes.admin.index') }}">Pilot themes</a>
 @endif

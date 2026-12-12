@@ -1,4 +1,4 @@
-[OpenSimCore](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimCore) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/06557b0891b92470dd9e6277c46d88d22ed81e65/modules/OpenSimCore/Resources/views/admin-layout.blade.php)
+[OpenSimCore](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimCore) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/29db630bfdea0b78b7a2b70b5d0fe3e964e35964/modules/OpenSimCore/Resources/views/admin-layout.blade.php)
 
 `modules/OpenSimCore/Resources/views/admin-layout.blade.php`
 
@@ -10,6 +10,7 @@ View reference `opensimcore::admin-layout`
 @php
     $osLinks = [
         'opensim.admin.index'=>'Suite overview',
+        'opensim.admin.setup'=>'Setup guide',
         'opensim.admin.crons'=>'Cron health',
         'opensim.admin.updates'=>'Updates',
         'opensimthemes.admin.index'=>'Pilot themes',

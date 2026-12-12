@@ -1,4 +1,4 @@
-[OpenSimThemes](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimThemes) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/06557b0891b92470dd9e6277c46d88d22ed81e65/modules/OpenSimThemes/Resources/views/index.blade.php)
+[OpenSimThemes](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimThemes) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/29db630bfdea0b78b7a2b70b5d0fe3e964e35964/modules/OpenSimThemes/Resources/views/index.blade.php)
 
 `modules/OpenSimThemes/Resources/views/index.blade.php`
 
@@ -28,6 +28,24 @@ View reference `opensimthemes::index`
 </section>
 <section class="os-panel">
     <h2>Website layout</h2>
+    <p>Seven parent · {{ $horizon['parent']?'Available':'Missing' }} · Layout folder · {{ $horizon['writable']?'Writable':'Read only' }}</p>
+    @if($horizon['installed'])
+        <p>Horizon · {{ count($horizon['missing']) }} missing files · {{ count($horizon['different']) }} different from this package</p>
+        @if($horizon['missing'] || $horizon['different'])
+            <details>
+                <summary>Review template differences</summary>
+                <p>Compare changed files with the bundled version before merging your customizations.</p>
+                @foreach($horizon['missing'] as $path)<p>Missing · <code>{{ $path }}</code></p>@endforeach
+                @foreach($horizon['different'] as $path)<p>Different · <code>{{ $path }}</code></p>@endforeach
+            </details>
+        @endif
+        @if($horizon['missing'] && $horizon['writable'] && $horizon['parent'])
+            <form method="post" action="{{ route('opensimthemes.admin.save') }}">
+                @csrf
+                <button class="btn" name="operation" value="repair">Restore missing Horizon files only</button>
+            </form>
+        @endif
+    @endif
     <div class="os-actions">
         @foreach($installed as $layout)
             @if($layout===$current)

@@ -2,7 +2,7 @@ Pilot theme installation, layout selection and Horizon styles
 
 [All modules](https://github.com/aorly/OpenSim-Suite/wiki/Blade)
 
-View namespace **opensimthemes** · [Module source](https://github.com/aorly/OpenSim-Suite/tree/06557b0891b92470dd9e6277c46d88d22ed81e65/modules/OpenSimThemes)
+View namespace **opensimthemes** · [Module source](https://github.com/aorly/OpenSim-Suite/tree/29db630bfdea0b78b7a2b70b5d0fe3e964e35964/modules/OpenSimThemes)
 
 - [Horizon / airports.show](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimThemes-horizon-airports-show)
 - [Horizon / app](https://github.com/aorly/OpenSim-Suite/wiki/Blade-OpenSimThemes-horizon-app)
