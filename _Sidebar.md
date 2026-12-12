@@ -1,0 +1,7 @@
+- [OpenSim Suite](https://github.com/aorly/OpenSim-Suite/wiki/Home)
+- [Installation and configuration](https://github.com/aorly/OpenSim-Suite/wiki/Installation)
+- [Migration checklist](https://github.com/aorly/OpenSim-Suite/wiki/Migration)
+- [Architecture and scenery](https://github.com/aorly/OpenSim-Suite/wiki/Architecture)
+- [Blade library](https://github.com/aorly/OpenSim-Suite/wiki/Blade)
+- [Build and test](https://github.com/aorly/OpenSim-Suite/wiki/Development)
+- [Stock installation results](https://github.com/aorly/OpenSim-Suite/wiki/Stock-tests)

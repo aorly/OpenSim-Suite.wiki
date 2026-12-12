@@ -1,0 +1,47 @@
+[OpenSimAcars](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimAcars) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/1095fc4c2d992ab6cf552878981c12244bac72b7/modules/OpenSimAcars/Resources/views/navigraph.blade.php)
+
+`modules/OpenSimAcars/Resources/views/navigraph.blade.php`
+
+View reference `opensimacars::navigraph`
+
+```blade
+@extends('app')
+
+@section('title', 'OpenSim ACARS · Navigraph Integration')
+
+@section('content')
+<div class="container py-4" style="max-width:640px;">
+    <div class="card border-0 shadow-sm" style="border-radius:16px;">
+        <div class="card-body p-4">
+            <h4 class="mb-2">Navigraph Integration (OpenSim ACARS)</h4>
+            <p class="text-muted">
+                Connect your own Navigraph account if your operator has enabled this integration.
+            </p>
+
+            @if(session('status'))
+                <div class="alert alert-success">{{ session('status') }}</div>
+            @endif
+            @if($errors->any())
+                <div class="alert alert-danger">{{ $errors->first() }}</div>
+            @endif
+
+            @if(!$configured)
+                <div class="alert alert-warning mb-0">
+                    Navigraph OAuth is not configured on this site yet. An admin needs to set <code>NAVIGRAPH_CLIENT_ID</code> and <code>NAVIGRAPH_CLIENT_SECRET</code> in <code>.env</code>.
+                </div>
+            @elseif($linked)
+                <div class="alert alert-success">Your Navigraph account is currently <strong>linked</strong>.</div>
+                <form method="POST" action="{{ route('opensimacars.navigraph.disconnect') }}">
+                    @csrf
+                    <button type="submit" class="btn btn-outline-danger">Disconnect Navigraph</button>
+                </form>
+            @else
+                <a href="{{ route('opensimacars.navigraph.connect') }}" class="btn btn-primary" style="background:#230c93;border-color:#230c93;">
+                    Connect Navigraph Account
+                </a>
+            @endif
+        </div>
+    </div>
+</div>
+@endsection
+```

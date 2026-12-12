@@ -1,0 +1,34 @@
+## Install on stock phpVMS 7.0.13
+
+1. Start on a staging copy. Back up the database, module files and storage together.
+2. Use the individual ZIPs with the module uploader or extract the combined ZIP into `modules/`. Check that `modules/OpenSimCore/module.json` exists.
+3. Disable each legacy counterpart before enabling its replacement. See the [migration guide](https://github.com/aorly/OpenSim-Suite/wiki/Migration).
+4. Run `php artisan cache:clear`, enable OpenSimCore first, then enable the features you need. Run `php artisan migrate --force` from the phpVMS root.
+5. Check `/admin/opensim` as an administrator. Sign in as a pilot and open **OpenSim** at `/opensim`. Check the expected tools before inviting pilots.
+6. Verify scheduled work, permissions and a representative flight against the [test results](https://github.com/aorly/OpenSim-Suite/wiki/Stock-tests).
+
+## Configure the modules
+
+These ports use phpVMS's `app`/`admin.app` layouts. No JetsGo theme files, operator assets or core patches are required by these modules. Existing operational table names are retained; legacy modules must be disabled before enabling their replacements. Rollback deliberately preserves historical data. Academy configuration starts empty, and passing an exam only grants an explicitly linked, active type rating.
+
+Install the updated Core before adding Standplan or Loadsheet. Run the module migrations. In Admin → Gate assignments, configure open gates at both airports. A booking with no known aircraft category can only use unrestricted gates. Standplan reserves both ends for up to 24 hours. Newly assigned gates stop blocking other bookings when their bid disappears. Existing legacy rows keep their original expiry rules.
+
+Loadsheet works independently of Standplan and displays its gates when available. Choose an existing bid, enter the load and fuel in kilograms and calculate or save. Saving creates a historical snapshot with simulated freight details. Reference weights are estimates for simulation. Unknown types show payload only. The planner makes no changes to bids or pilot reports.
+
+Install the updated Core first and apply migrations before opening the new pages. Disable JetsGoFleet, JetsGoAssignments and JetsGoDispatch before enabling their respective replacements. Fleet Registry is in the admin menu. Select the owning airline, configure the subfleet and enter a registration or use the simulated OS prefix. Set opensimhangar.prefix to one or two alphanumeric characters in Laravel configuration to change automatic registrations. Loadsheet reads the saved cabin size when available.
+
+My assignments uses eligible scheduled flights operating on the issue date. The roster links to the stock flight details page for booking. A private free-route booking cannot earn credit for a scheduled assignment. Completion and reversal run on report events and hourly recovery. Bonus points depend on OpenSimOperations. Free Route Dispatch uses phpVMS airport records only. It opens SimBrief preparation when configured and falls back to My bookings. Gates and loads are optional.
+
+### Travel and charters
+
+Install the matching Core before updating Dispatch or installing any of these three modules. Disable the corresponding legacy provider first. Each new module requires only Core. Apply the migrations before serving requests. Configure tariffs in JumpSeat Travel and Aircraft Transfers. Paid movements require funded pilot and airline journals in the configured currency. For new fleets without accepted fuel records, choose a fixed or free transfer policy. Quotes last five minutes. Each successful confirmation records one movement and its payment references. Install OpenSimOperations to enable points.
+
+Under Charter management → Runways, enter runway directions from your own permitted simulator data at two or more phpVMS airports. The package ships no airport or runway dataset. Configure active subfleet fares, check the aircraft range and screening profiles and use Generate or Create mission. The aircraft must be parked at the origin. Automatic replenishment uses the phpVMS hourly event and requires an administrator account. Set the target to zero to stop it. The screening rules are simulation estimates. Charter contract values are descriptive and do not post a payout. The pilot reservation uses stock bids, and completion requires an accepted report matching the pilot, assigned aircraft, flight and airports.
+
+### Final feature ports
+
+Back up the database and storage before testing an upgrade. Install Core first. Disable JetsGoTheme, VAEvents and JetsGoAcars before enabling their respective replacements, and select the default theme. The names of legacy database tables are retained. Run migrations before opening the boards or enabling the scheduler. Do not run both versions of a feature together.
+
+* **Operations** uses /operations and /admin/opensim-operations. Automatic starts are off on fresh installations. Review inherited settings and aircraft programs before authorizing airline charges. Hourly processing signs off elapsed work, checks aircraft and retries pending points. Manual cancellation refunds the original journal. Imported bases and programs are retained. The new board covers common decisions and does not reproduce every legacy configuration screen or the old points appeal UI.
+* **Challenges** uses /challenges and /admin/opensim-challenges. Enter an ordered sequence of phpVMS airport codes for a tour or a single pair for a group flight. Progress counts accepted submissions within the UTC window after registration. Rejected reports reverse progress. Review already granted stock awards manually, since an award might have another source. Archive and recreate to change a published itinerary.
+* **ACARS** uses /admin/opensim-acars and preserves /api/v1/acars and /acars/debrief/{id}. Adapted from OpenSim-ACARS-phpVMS revision cbdd3b2. The standalone updater is excluded to avoid installing the other package over this port. Carry over the branding settings through the new admin screen. Seed templates and explicitly enable the intended rules. Tracking requires a matching booking and an eligible aircraft. The compatibility airport pack contains the operator's phpVMS airport records only. Use records authorized for distribution. No hosted AIRAC, procedures or scenery files are supplied. Pilot scenery inventory and an optional geometry provider are separate. Verify a desktop flight from start through debrief on staging before switching pilots.

@@ -1,0 +1,12 @@
+[OpenSimDeadhead](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimDeadhead) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/1095fc4c2d992ab6cf552878981c12244bac72b7/modules/OpenSimDeadhead/Resources/views/jumpseat-js.blade.php)
+
+`modules/OpenSimDeadhead/Resources/views/jumpseat-js.blade.php`
+
+View reference `opensimdeadhead::jumpseat-js`
+
+```blade
+<script>
+(function(){'use strict';function initialize(){const $=window.jQuery;if(!$||!$.fn.select2)return;$('[data-jjs-select]').each(function(){const select=$(this);if(select.hasClass('select2-hidden-accessible'))return;select.select2({width:'100%',placeholder:'City, airport name, IATA or ICAO',minimumInputLength:2,allowClear:true,dropdownParent:select.closest('.jjs-widget'),ajax:{url:this.dataset.airportsUrl,dataType:'json',delay:300,data:params=>({q:params.term||'',page:params.page||1}),processResults:data=>data},language:{errorLoading:()=> 'Airport search unavailable. Use the airport search & travel history link below.'}});select.next('.select2-container').find('.select2-selection').attr('aria-labelledby',this.id+'-label');const label=select.closest('form').find('label[for="'+this.id+'"]');label.attr('id',this.id+'-label');select.on('select2:open',()=>{const field=select.closest('.jjs-widget').find('.select2-search__field');field.attr('aria-label','Search destination by city, airport, IATA or ICAO');if(field.length)field[0].focus();});});}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',initialize,{once:true});else initialize();}());
+
+</script>
+```

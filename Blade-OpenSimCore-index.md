@@ -1,0 +1,26 @@
+[OpenSimCore](https://github.com/aorly/OpenSim-Suite/wiki/OpenSimCore) · [All templates](https://github.com/aorly/OpenSim-Suite/wiki/Blade) · [Original file](https://github.com/aorly/OpenSim-Suite/blob/1095fc4c2d992ab6cf552878981c12244bac72b7/modules/OpenSimCore/Resources/views/index.blade.php)
+
+`modules/OpenSimCore/Resources/views/index.blade.php`
+
+View reference `opensimcore::index`
+
+```blade
+@extends('admin.app')
+@section('title', 'OpenSim Suite')
+@section('content')
+<section class="card"><div class="card-body">
+    <h1>OpenSim Suite</h1>
+    <p>Migration workspace for standard phpVMS. This foundation does not activate or replace existing modules.</p>
+    <h2>Capabilities registered with the suite</h2>
+    <ul>@forelse($capabilities as $capability => $module)<li>{{ $capability }} · {{ $module }}</li>@empty<li>No migrated feature providers registered yet.</li>@endforelse</ul>
+    <h2>Airport reference</h2>
+    <p>Uses your phpVMS airport catalogue. No AIRAC module or navigation database is included.</p>
+    <ul>@foreach($airportCapabilities as $capability => $available)<li>{{ str_replace('_', ' ', $capability) }}: {{ $available ? 'Available' : 'Not supplied' }}</li>@endforeach</ul>
+    <h2>Migration catalogue</h2>
+    <p>Installation does not prove stock compatibility. Ported modules show suite dependencies; remaining entries show legacy dependencies that still need extraction.</p>
+    <div class="table-responsive"><table class="table"><thead><tr><th>Feature</th><th>Module ID</th><th>Installed state</th><th>Missing dependencies</th><th>Migration status</th></tr></thead><tbody>
+    @foreach($modules as $module)<tr><td>{{ $module['name'] }}</td><td>{{ $module['module'] ?? $module['legacy_id'] }}</td><td>{{ !$module['installed'] ? 'Not installed' : ($module['enabled'] ? 'Enabled' : 'Disabled') }}</td><td>{{ implode(', ', $module['missing_dependencies']) ?: 'None declared missing' }}</td><td>{{ $module['stage'] }}</td></tr>@endforeach
+    </tbody></table></div>
+</div></section>
+@endsection
+```
