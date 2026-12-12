@@ -19,6 +19,8 @@ Install the updated Core first and apply migrations before opening the new pages
 
 My assignments uses eligible scheduled flights operating on the issue date. The roster links to the stock flight details page for booking. A private free-route booking cannot earn credit for a scheduled assignment. Completion and reversal run on report events and hourly recovery. Bonus points depend on OpenSimOperations. Free Route Dispatch uses phpVMS airport records only. It opens SimBrief preparation when configured and falls back to My bookings. Gates and loads are optional.
 
+[Optional integrations](https://github.com/aorly/OpenSim-Suite/wiki/Optional-integrations)
+
 ### Travel and charters
 
 Install the matching Core before updating Dispatch or installing any of these three modules. Disable the corresponding legacy provider first. Each new module requires only Core. Apply the migrations before serving requests. Configure tariffs in JumpSeat Travel and Aircraft Transfers. Paid movements require funded pilot and airline journals in the configured currency. For new fleets without accepted fuel records, choose a fixed or free transfer policy. Quotes last five minutes. Each successful confirmation records one movement and its payment references. Install OpenSimOperations to enable points.

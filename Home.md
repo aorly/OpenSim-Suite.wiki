@@ -6,6 +6,7 @@ OpenSimCore and all 16 feature ports are available for development testing on ph
 
 
 - [Installation and configuration](https://github.com/aorly/OpenSim-Suite/wiki/Installation)
+- [Optional integrations](https://github.com/aorly/OpenSim-Suite/wiki/Optional-integrations)
 - [Migration checklist](https://github.com/aorly/OpenSim-Suite/wiki/Migration)
 - [Architecture and scenery](https://github.com/aorly/OpenSim-Suite/wiki/Architecture)
 - [Blade library](https://github.com/aorly/OpenSim-Suite/wiki/Blade)

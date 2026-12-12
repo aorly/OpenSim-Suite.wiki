@@ -4,6 +4,7 @@ Run these commands from this repository, with the original airline source and a 
 python tools/audit.py --repo PATH_TO_AIRLINE_SOURCE --stock PATH_TO_STOCK_PHPVMS --output compatibility.json
 php tests/core.php PATH_TO_STOCK_PHPVMS
 php tests/features.php PATH_TO_STOCK_PHPVMS
+php tests/integrations.php PATH_TO_STOCK_PHPVMS
 php tests/features.php PATH_TO_STOCK_PHPVMS OpenSimDeadhead
 php tests/features.php PATH_TO_STOCK_PHPVMS OpenSimReposition
 php tests/features.php PATH_TO_STOCK_PHPVMS OpenSimCharter
@@ -23,4 +24,4 @@ Preserve original source and asset notices. The migration inventory is not a bla
 
 Run `python tools/build_wiki.py NEW_EMPTY_DIRECTORY` after committing source changes. Review the generated Markdown before copying it into the Wiki checkout. Preserve unrelated pages. Review renamed or retired templates separately.
 
-[Full README](https://github.com/aorly/OpenSim-Suite/blob/1095fc4c2d992ab6cf552878981c12244bac72b7/README.md) · [Compatibility audit](https://github.com/aorly/OpenSim-Suite/blob/1095fc4c2d992ab6cf552878981c12244bac72b7/compatibility.json)
+[Full README](https://github.com/aorly/OpenSim-Suite/blob/74a81d80eaa2e1d7a9200825c7d9ac740beea20b/README.md) · [Compatibility audit](https://github.com/aorly/OpenSim-Suite/blob/74a81d80eaa2e1d7a9200825c7d9ac740beea20b/compatibility.json)

@@ -2,7 +2,7 @@
 
 Browse the full template source by module. The final row contains test fixtures. The application still loads its templates from each module's **Resources/views** directory. Edit the repository and regenerate these pages when templates change.
 
-Revision [1095fc4c](https://github.com/aorly/OpenSim-Suite/commit/1095fc4c2d992ab6cf552878981c12244bac72b7)
+Revision [74a81d80](https://github.com/aorly/OpenSim-Suite/commit/74a81d80eaa2e1d7a9200825c7d9ac740beea20b)
 
 | Module | Views | Purpose |
 |---|---:|---|
